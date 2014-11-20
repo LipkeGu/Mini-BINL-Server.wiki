@@ -9,3 +9,7 @@ Where can i run it?
 - Linux / OpenWRT
 - MacOS
 - BSD should also work
+
+What does i need?
+
+- An TFTP and DHCP Server which can send wdsnbp.0 (wdsnbp.n12) to the BOOTP Client.
