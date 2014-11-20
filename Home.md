@@ -12,4 +12,10 @@ Where can i run it?
 
 What does i need?
 
-- An TFTP and DHCP Server which can send wdsnbp.0 (wdsnbp.n12) to the BOOTP Client.
+- An TFTP and DHCP (ex. DnsMasq) and Samba Server which can send wdsnbp.0 (wdsnbp.n12) 
+to the BOOTP Client.
+
+What can i "NetInstall" ?
+
+Windows Vista - Windows 10 (TP)
+Windows XP via bypassing the RIS (OSChooser) stuff
