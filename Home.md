@@ -17,8 +17,8 @@ What does i need?
 
 What can i "NetInstall" ?
 
-Windows Vista - Windows 10 (TP)
-Windows XP (by bypassing all the RIS stuff
+- Windows Vista - Windows 10 (TP)
+- Windows XP (by bypassing all the RIS stuff)
 
 Features
 - WDS services
