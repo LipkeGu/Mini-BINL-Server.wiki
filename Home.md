@@ -12,13 +12,8 @@ Where can i use it?
 
 What does i need?
 
-- An TFTP, DHCP, and Samba-Server wdsnbp.0 (wdsnbp.n12) to the BOOTP Client.
-- wdsnbp.n12
-
-What can i "Install over the Network"?
-
-- Windows Vista - Windows 10 (TP)
-- Windows XP (by bypassing all the RIS stuff)
+- TFTP, DHCP and Samba.
+- The Windows PXE Bootfiles
 
 Features
 - WDS services
