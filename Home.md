@@ -18,7 +18,3 @@ What does i need?
 Features
 - WDS services
 - System Architecture detection (WDS behavor)
-
-There are 2 branches:
-"WithoutRIS" - contains only WDS and NCQ-Stuff (NIC Query)
-"Master" - Contains all, WDS, and the other features
