@@ -15,8 +15,8 @@ _Der Client soll die angegebene Dauer von Sekunden warten, bis dieser eine neue 
 `TFTPRetryCount: 5`
 
 _Gibt an, wie oft ein Client versucht den Server zu kontaktieren._
-Beispiel: `PollIntervall` * `TFTPRetryCount` 
 
+Beispiel: `PollIntervall` * `TFTPRetryCount` 
 
 **AllowUnknownClients**
 
