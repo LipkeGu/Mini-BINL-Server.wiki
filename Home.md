@@ -18,3 +18,4 @@ What does i need?
 Features
 - WDS services
 - System Architecture detection (WDS behavor)
+- Whitelist support
