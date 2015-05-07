@@ -1,7 +1,7 @@
-# Mini-WDSServer wiki!
+# Wiki!
 
-This Project should help to Install Windows from a linux or Windows box over the Network.
-It can also run on OpenWRT Devices which has the ability to provide USB Storage
+This Project should help to Install Windows over the Network.
+It can also run on OpenWRT devices which has the ability to provide USB Storage
 
 Where can i use it?
 
