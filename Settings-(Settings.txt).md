@@ -24,14 +24,11 @@ Beispiel: `PollIntervall` * `TFTPRetryCount`
 
 _Legt fest, ob der WDS Server einem unbekannten Client anworten soll._
 
-_Unbekannte Clients sind Clients, welche nicht in Clients.txt gelistet sind._
-
-
 **ShowClientRequests**
 
 `ShowClientRequests: 0`
 
-_Zeigt wenn aktiviert, anfragen von Unbekannten Clients an._
+_Zeigt wenn aktiviert, anfragen von unbekannten Clients an._
 
 Beispiel:
 
